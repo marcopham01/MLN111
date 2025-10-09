@@ -1,14 +1,9 @@
-import '@fontsource/sirin-stencil';
-import '@fontsource/kaushan-script';
+import '@fontsource/bebas-neue';
+import '@fontsource/merriweather';
 
 import { createGlobalStyle } from 'styled-components';
 
 const GlobalStyles = createGlobalStyle`
-
-${'' /* *{
-    outline: 1px solid red !important;
-}  */}
-
 html.has-scroll-smooth {
     overflow: hidden;
     position: fixed;
@@ -23,7 +18,7 @@ html.has-scroll-smooth {
     padding: 0;
 }
 body{
-    font-family: "Sirin Stencil";
+    font-family: "Merriweather", serif;
     overflow-x: hidden;
 }
 h1,h2,h3,h4,h5,h6{

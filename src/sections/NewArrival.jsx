@@ -113,20 +113,25 @@ const Title = styled(motion.h1)`
   }
 `;
 const Text = styled.div`
-  width: 20%;
-  font-size: ${(props) => props.theme.fontlg};
-  font-weight: 300;
+  width: 24%;
+  font-size: ${(props) => props.theme.fontmd};
+  font-weight: 400;
+  line-height: 1.7;
   position: absolute;
-  padding: 2rem;
+  padding: 2.5rem 2rem 2.5rem 2.5rem;
   top: 0;
   right: 0;
   z-index: 11;
+  background: rgba(255,255,255,0.85);
+  border-left: 3px solid ${(props) => props.theme.text};
+  border-radius: 0 8px 8px 0;
+  max-height: 95vh;
+  overflow-y: auto;
+  box-sizing: border-box;
 
   @media (max-width: 48em) {
     display: none;
-  
   }
- 
 `;
 
 const Item = styled.div`
@@ -137,19 +142,33 @@ const Item = styled.div`
   margin: 5rem 0;
 
   h2 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin: 1.2rem 0 0.5rem 0;
+    text-align: center;
   }
-
+  p {
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: center;
+    margin: 0 0 1rem 0;
+    color: #222;
+    line-height: 1.6;
+    max-width: 90%;
+  }
   img {
     width: 100%;
     height: auto;
     z-index: 5;
   }
 `;
-const Photos = ({ img, name }) => {
+
+const Photos = ({ img, title, desc }) => {
   return (
     <Item>
-      <img width="400" height="600" src={img} alt={name} />
-      <h2>{name}</h2>
+      <img width="400" height="600" src={img} alt={title} />
+      <h2>{title}</h2>
+      <p>{desc}</p>
     </Item>
   );
 };
@@ -222,24 +241,37 @@ let t1= gsap.timeline();
       </Title>
 
       <Container ref={ScrollingRef}>
-        <Photos img={img1} name="Denim" />
-        <Photos img={img2} name="Cool Dresses" />
-        <Photos img={img3} name="Jackets" />
-        <Photos img={img4} name="T-shirts" />
+        <Photos
+          img={img1}
+          title="Mối quan hệ giữa lý luận và thực tiễn"
+          desc="Chiến thắng 30/4 là minh chứng sinh động cho việc vận dụng sáng tạo lý luận Mác – Lênin vào thực tiễn cách mạng Việt Nam — khi tư tưởng độc lập, tự chủ được cụ thể hóa bằng hành động giải phóng dân tộc."
+        />
+        <Photos
+          img={img2}
+          title="Ý thức xã hội phản ánh tồn tại xã hội"
+          desc="Trong gian khổ chiến tranh, ý thức đoàn kết và khát vọng thống nhất đất nước đã trở thành sức mạnh tinh thần, phản ánh hiện thực xã hội Việt Nam trong thời kỳ đấu tranh giành độc lập."
+        />
+        <Photos
+          img={img3}
+          title="Quy luật phát triển – Cái mới tất yếu thắng cái cũ"
+          desc="Thắng lợi của cách mạng Việt Nam thể hiện quy luật triết học: khi cái cũ (chế độ thực dân, tay sai) không còn phù hợp, cái mới – độc lập, tự do – sẽ vươn lên thay thế."
+        />
+        <Photos
+          img={img4}
+          title="Ý nghĩa hiện đại của triết học Mác – Lênin"
+          desc="Giá trị triết học của chiến thắng 30/4 vẫn soi sáng hôm nay: kết hợp lý luận với hành động, phát triển tư duy phản biện và năng lực vận dụng triết học vào đời sống."
+        />
       </Container>
 
       <Text data-scroll data-scroll-speed="-4">
-        There is new collection available for cool clothes in all sizes. This collection
-        is a great way to find a new look for you. It offers a variety of cool apparel
-        styles to fit your taste, while you can also find some cool clothes that you can
-        wear everyday.
+        Chiến thắng 30/4/1975 không chỉ là dấu mốc lịch sử của dân tộc, mà còn là minh chứng sống động cho giá trị triết học Mác – Lênin trong mối quan hệ giữa lý luận và thực tiễn.
+        Thông qua việc vận dụng sáng tạo chủ nghĩa Mác – Lênin vào điều kiện cụ thể của Việt Nam, cách mạng đã chứng minh rằng thực tiễn là tiêu chuẩn của chân lý – con đường độc lập, tự chủ, tất yếu dẫn đến thắng lợi.
         <br />
         <br />
-        The first line of clothing you will see on this collection is for men. The
-        collection also includes three new styles for women.
+        Thắng lợi ấy cũng thể hiện quy luật phát triển tất yếu của xã hội: khi cái cũ lỗi thời, cái mới – tiến bộ và chính nghĩa – sẽ vươn lên.
         <br />
         <br />
-        Give it a try and experience a new look.
+        Ngày nay, tinh thần triết học của chiến thắng 30/4 vẫn còn nguyên giá trị, thôi thúc thế hệ trẻ kết hợp lý luận với hành động, xây dựng và bảo vệ Tổ quốc bằng tư duy sáng tạo và niềm tin khoa học.
       </Text>
     </Section>
   );

@@ -26,33 +26,34 @@ const Section = styled.section`
 
 const Left = styled.div`
   width: 50%;
-  font-size: ${(props) => props.theme.fontlg};
-  font-weight: 300;
+  font-size: 1em; // nhỏ hơn, dễ đọc
+  font-family: "Merriweather", serif; // hoặc "Lora", serif
+  line-height: 1.8; // tăng khoảng cách dòng cho dễ nhìn
+  font-weight: 400;
+  color: #222; // màu tối nhẹ, dịu mắt
   position: relative;
   z-index: 5;
-  margin-top: 20%;
+  margin-top: 15%;
 
   @media (max-width: 64em) {
     width: 80%;
-
     position: absolute;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%) !important;
     margin: 0 auto;
-
     padding: 2rem;
-    font-weight: 600;
-
+    font-weight: 400;
     backdrop-filter: blur(2px);
     background-color: ${(props) => `rgba(${props.theme.textRgba},0.4)`};
     border-radius: 20px;
+    font-size: 0.95em;
   }
   @media (max-width: 48em) {
-    font-size: ${(props) => props.theme.fontmd};
+    font-size: 0.9em;
   }
   @media (max-width: 30em) {
-    font-size: ${(props) => props.theme.fontsm};
+    font-size: 0.85em;
     padding: 2rem;
     width: 70%;
   }
@@ -141,23 +142,16 @@ const About = () => {
         data-scroll-speed="-2"
         data-scroll-direction="horizontal"
       >
-        About Us
+        Bối cảnh lịch sử
       </Title>
       <Left data-scroll data-scroll-sticky data-scroll-target="#fixed-target">
-        We&apos;re fashion studio based in california. We create unique designs
-        that will blow your mind. We also design unique jewellary pieces.
-        Fashion is an ART that can not be grasped by everyone.
+        Sau Hiệp định Paris năm 1973, chiến tranh ở Việt Nam chưa thật sự chấm dứt. Quân đội Mỹ rút về nước, nhưng chính quyền Sài Gòn vẫn được Mỹ viện trợ mạnh về kinh tế và vũ khí. Ở miền Nam, tình hình chính trị rối ren, đời sống nhân dân khó khăn, lạm phát và thất nghiệp lan rộng. Chính quyền Sài Gòn mất dần kiểm soát ở nhiều vùng nông thôn.
         <br />
         <br />
-        We are very dedicated to making our products. We offer unique and
-        creative products to a wide range of people. We have a variety of
-        styles, but for most people, all of the options are in the box. We
-        specialize in making things that make you happy.
+        Trong khi đó, miền Bắc nhanh chóng khôi phục sau chiến tranh phá hoại, dốc toàn lực chi viện cho miền Nam. Hàng vạn tấn vũ khí, lương thực và lực lượng được đưa vào chiến trường thông qua đường Trường Sơn. Quân Giải phóng miền Nam củng cố lực lượng, mở nhiều chiến dịch lớn để mở rộng vùng giải phóng.
         <br />
         <br />
-        We strive to build on our vision. As a fashion label, we do our best to
-        create amazing experiences for all people. We are always looking to make
-        something that is easy for everyone.
+        Đầu năm 1975, tương quan lực lượng đã nghiêng hẳn về phía cách mạng. Sau thắng lợi tại Buôn Ma Thuột, quân ta mở chiến dịch Tây Nguyên, Huế – Đà Nẵng, rồi tiến đến chiến dịch Hồ Chí Minh lịch sử. Ngày 30/4/1975, quân Giải phóng tiến vào Dinh Độc Lập, kết thúc chiến tranh, giải phóng hoàn toàn miền Nam, thống nhất đất nước.
       </Left>
 
       <Right>

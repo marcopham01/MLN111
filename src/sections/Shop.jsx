@@ -31,24 +31,44 @@ const Section = styled(motion.section)`
   /* background-color: orange; */
 `;
 
-const Title = styled.h1`
-  font-size: ${(props) => props.theme.fontxxxl};
-  font-family: "Kaushan Script";
-  font-weight: 300;
-  /* text-transform: capitalize; */
-  color: ${(props) => props.theme.text};
-  text-shadow: 1px 1px 1px ${(props) => props.theme.body};
-
+const TitleWrapper = styled.div`
   position: absolute;
   top: 1rem;
   left: 5%;
   z-index: 11;
+  width: 100%;
+`;
 
+const TitleLine1 = styled.h1`
+  font-size: ${(props) => props.theme.fontxxxl};
+  font-family: "Kaushan Script";
+  font-weight: 300;
+  color: ${(props) => props.theme.text};
+  text-shadow: 1px 1px 1px ${(props) => props.theme.body};
+  margin: 0;
   @media (max-width: 64em) {
     font-size: ${(props) => props.theme.fontxxl};
   }
   @media (max-width: 48em) {
     font-size: ${(props) => props.theme.fontxl};
+  }
+`;
+
+const TitleLine2 = styled.h1`
+  font-size: ${(props) => props.theme.fontxxxl};
+  font-family: "Kaushan Script";
+  font-weight: 300;
+  color: ${(props) => props.theme.text};
+  text-shadow: 1px 1px 1px ${(props) => props.theme.body};
+  margin: 0;
+  margin-left: 4rem; // lệch phải
+  @media (max-width: 64em) {
+    font-size: ${(props) => props.theme.fontxxl};
+    margin-left: 2rem;
+  }
+  @media (max-width: 48em) {
+    font-size: ${(props) => props.theme.fontxl};
+    margin-left: 1rem;
   }
 `;
 
@@ -126,9 +146,8 @@ const Item = styled(motion.div)`
   }
 `;
 //data-scroll data-scroll-speed="-2" data-scroll-direction="horizontal"
-const Product = ({ img, title = "" }) => {
+const Product = ({ img, time = "", title = "", desc = "" }) => {
   return (
-    // x: 100, y: -100
     <Item
       initial={{ filter: "grayscale(100%)" }}
       whileInView={{ filter: "grayscale(0%)" }}
@@ -136,7 +155,13 @@ const Product = ({ img, title = "" }) => {
       viewport={{ once: false, amount: "all" }}
     >
       <img width="400" height="600" src={img} alt={title} />
-      <h1>{title}</h1>
+      <div style={{ textAlign: "center", marginTop: "1rem" }}>
+        <span style={{ fontSize: "1rem", fontWeight: 400, display: "block", opacity: 0.7 }}>
+          {time}
+        </span>
+        <h1 style={{ fontSize: "1.4rem", fontWeight: 600, margin: "0.5rem 0" }}>{title}</h1>
+        <p style={{ textAlign: "center", fontSize: "1.1rem", fontWeight: 400 }}>{desc}</p>
+      </div>
     </Item>
   );
 };
@@ -196,34 +221,61 @@ const Shop = () => {
 
   return (
     <Section ref={ref} id="shop">
-      <Title data-scroll data-scroll-speed="-1">
-        New Collection
-      </Title>
+      <TitleWrapper data-scroll data-scroll-speed="-1">
+        <TitleLine1>Từ khát vọng độc lập</TitleLine1>
+        <TitleLine2>đến chiến thắng lịch sử</TitleLine2>
+      </TitleWrapper>
       <Left>
         <p>
-          The brand new collection is currently being developed in USA. We
-          create our products using best quality material, including the use of
-          some of the pure fabrics to make our products. All products are made
-          using the best materials, from the finest cotton to the finest
-          fabrics.
+          Mùa Xuân 1975 không chỉ là cuộc tổng tiến công quân sự,
+          mà còn là minh chứng cho sức mạnh của ý chí, niềm tin và khát vọng thống nhất dân tộc.
           <br /> <br />
-          We have lots of different clothing options like shoes, jackets and
-          dresses. Not only clothes but we also provide unique Jewellery as
-          well. It is great for us to carry our new clothes all around the
-          country and look different.
+          Mỗi chiến dịch, mỗi chiến thắng là một bước đi tất yếu trong quy luật của lịch sử — nơi chính nghĩa và lòng dân gặp nhau.
         </p>
       </Left>
       <Right data-scroll ref={Horizontalref}>
-        <Product img={img3} title="Sweatshirts" />
-        <Product img={img4} title="Ethnic Wear" />
-        <Product img={img1} title="Man Basics" />
-        <Product img={img2} title="Tops" />
-        <Product img={img5} title="Blazers" />
-        <Product img={img6} title="Suits" />
-        <Product img={img7} title="Antiques" />
-        <Product img={img8} title="Jewellery" />
-        <Product img={img9} title="Watches" />
-        <Product img={img10} title="Special Edition" />
+        <Product
+          img={img3}
+          time="08/01/1975"
+          title="Chiến dịch Tây Nguyên mở màn"
+          desc="Bắt đầu cuộc tổng tiến công mùa Xuân 1975. Tây Nguyên được chọn làm hướng chiến lược chủ yếu."
+        />
+        <Product
+          img={img4}
+          time="10/03/1975"
+          title="Giải phóng Buôn Ma Thuột"
+          desc="Đòn quyết định làm tan rã phòng tuyến của quân Sài Gòn ở Tây Nguyên, tạo hiệu ứng domino."
+        />
+        <Product
+          img={img5}
+          time="24–29/03/1975"
+          title="Giải phóng Huế và Đà Nẵng"
+          desc="Quân Giải phóng tiến công thần tốc, giải phóng hai thành phố lớn miền Trung, mở đường vào Nam."
+        />  
+        <Product
+          img={img6}
+          time="09/04–26/04/1975"
+          title="Chiến dịch Hồ Chí Minh bắt đầu"
+          desc="Tổng tiến công cuối cùng với 5 hướng chủ lực, mục tiêu giải phóng Sài Gòn – Gia Định."
+        />
+        <Product
+          img={img7}
+          time="26–29/04/1975"
+          title="Tiến vào cửa ngõ Sài Gòn"
+          desc="Quân ta áp sát nội đô, đánh chiếm các căn cứ trọng yếu như Tân Sơn Nhất, Biên Hòa, Long Thành..."
+        />
+        <Product
+          img={img8}
+          time="30/04/1975"
+          title="Giải phóng Sài Gòn, thống nhất đất nước"
+          desc="Xe tăng 390 húc đổ cổng Dinh Độc Lập lúc 10h45. Tổng thống Dương Văn Minh đầu hàng vô điều kiện."
+        />
+        <Product
+          img={img9}
+          time="01/05/1975"
+          title="Toàn thắng và khởi đầu mới"
+          desc="Miền Nam hoàn toàn giải phóng. Cả nước bước vào thời kỳ thống nhất, xây dựng chủ nghĩa xã hội."
+        />
       </Right>
     </Section>
   );

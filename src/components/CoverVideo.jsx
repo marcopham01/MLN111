@@ -105,18 +105,10 @@ const CoverVideo = () => {
           <motion.h1
             variants={item}
             data-scroll
-            data-scroll-delay="0.20"
-            data-scroll-speed="4"
-          >
-            T
-          </motion.h1>
-          <motion.h1
-            variants={item}
-            data-scroll
             data-scroll-delay="0.16"
             data-scroll-speed="4"
           >
-            a
+            1
           </motion.h1>
           <motion.h1
             variants={item}
@@ -124,7 +116,7 @@ const CoverVideo = () => {
             data-scroll-delay="0.13"
             data-scroll-speed="4"
           >
-            n
+            9
           </motion.h1>
           <motion.h1
             variants={item}
@@ -132,7 +124,7 @@ const CoverVideo = () => {
             data-scroll-delay="0.09"
             data-scroll-speed="4"
           >
-            k
+            7
           </motion.h1>
           <motion.h1
             variants={item}
@@ -140,23 +132,7 @@ const CoverVideo = () => {
             data-scroll-delay="0.06"
             data-scroll-speed="4"
           >
-            3
-          </motion.h1>
-          <motion.h1
-            variants={item}
-            data-scroll
-            data-scroll-delay="0.04"
-            data-scroll-speed="4"
-          >
-            9
-          </motion.h1>
-          <motion.h1
-            variants={item}
-            data-scroll
-            data-scroll-delay="0.01"
-            data-scroll-speed="4"
-          >
-            0
+            5
           </motion.h1>
         </div>
         <motion.h2
