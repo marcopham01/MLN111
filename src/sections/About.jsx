@@ -1,9 +1,9 @@
 import React from "react";
 import styled from "styled-components";
 
-import img1 from "../assets/Images/1.webp";
-import img2 from "../assets/Images/2.webp";
-import img3 from "../assets/Images/3.webp";
+import img1 from "../assets/Images/HCMCampaign.png";
+import img2 from "../assets/Images/VoNguyenGiap.jpg";
+import img3 from "../assets/Images/BacHoKinhYeu.jpg";
 
 const Section = styled.section`
   min-height: 100vh;
@@ -65,8 +65,9 @@ const Right = styled.div`
   /* min-height: 100vh; */
 
   img {
-    width: 100%;
+    width: 80%;
     height: auto;
+    margin-top: 22%;
   }
 
   .small-img-1 {
@@ -74,12 +75,13 @@ const Right = styled.div`
     position: absolute;
     right: 95%;
     bottom: 10%;
+    opacity: 0.7;
   }
   .small-img-2 {
     width: 40%;
     position: absolute;
     left: 80%;
-    top: 30%;
+    top: 10%;
   }
   @media (max-width: 64em) {
     width: 100%;

@@ -20,7 +20,7 @@ const Section = styled.section`
 `;
 
 const Container = styled.div`
-  min-height: 100vh;
+  min-height: 50vh;
 
   display: flex;
   flex-direction: column;
@@ -77,7 +77,7 @@ const Marquee = () => {
             data-scroll-speed="8"
             data-scroll-target="#direction"
           >
-            Fashon is an armour
+            Mọi chiến thắng vĩ đại
           </span>
         </Banner>
         <Banner data-scroll data-scroll-speed="-2" data-scroll-target="#direction">
@@ -87,7 +87,7 @@ const Marquee = () => {
             data-scroll-speed="-6"
             data-scroll-target="#direction"
           >
-            To survive everyday life
+            đều bắt đầu từ
           </span>
         </Banner>
         <Banner>
@@ -97,27 +97,7 @@ const Marquee = () => {
             data-scroll-speed="6"
             data-scroll-target="#direction"
           >
-            One is never over-dressed or
-          </span>
-        </Banner>
-        <Banner>
-          <span
-            data-scroll
-            data-scroll-direction="horizontal"
-            data-scroll-speed="-4"
-            data-scroll-target="#direction"
-          >
-            under-dressed
-          </span>
-        </Banner>
-        <Banner data-scroll data-scroll-speed="6" data-scroll-target="#direction">
-          <span
-            data-scroll
-            data-scroll-direction="horizontal"
-            data-scroll-speed="6"
-            data-scroll-target="#direction"
-          >
-            with a Little Black Dress.
+            tư tưởng đúng đắn
           </span>
         </Banner>
       </Container>

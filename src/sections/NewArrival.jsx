@@ -4,10 +4,10 @@ import ScrollTrigger from 'gsap/ScrollTrigger';
 import React, {  useLayoutEffect, useRef } from 'react';
 import styled from 'styled-components';
 
-import img1 from '../assets/Images/11.webp';
-import img2 from '../assets/Images/12.webp';
-import img3 from '../assets/Images/13.webp';
-import img4 from '../assets/Images/14.webp';
+import img1 from '../assets/Images/KeHoach.jpg';
+import img2 from '../assets/Images/AnMung.jpg';
+import img3 from '../assets/Images/HucCong.jpg';
+import img4 from '../assets/Images/HienTai.jpg';
 
 const Section = styled.section`
   min-height: 100vh;
@@ -26,14 +26,13 @@ const Section = styled.section`
 
 const Overlay = styled.div`
   position: absolute;
-  top: 50%;
+  top: 0; // Sửa lại từ 50% thành 0
   left: 50%;
-  transform: translate(-50%, -50%);
+  transform: translateX(-50%); // Chỉ dịch ngang, không dịch dọc nữa
   width: 30vw;
   height: 90vh;
   box-shadow: 0 0 0 5vw ${(props) => props.theme.text};
   border: 3px solid black;
-
   z-index: 11;
 
   @media (max-width: 70em) {
@@ -62,30 +61,24 @@ const Overlay = styled.div`
 
 const Container = styled.div`
   position: absolute;
-  top: 0%;
+  top: 0;
   left: 50%;
-  transform: translate(-50%, 0%);
+  transform: translateX(-50%);
   width: 25vw;
   height: auto;
-  /* background-color: yellow; */
-
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
 
   @media (max-width: 64em) {
-  width: 30vw;
-
-
+    width: 30vw;
   }
   @media (max-width: 48em) {
-  width: 40vw;
-
+    width: 40vw;
   }
   @media (max-width: 30em) {
-  width: 60vw;
-
+    width: 60vw;
   }
 `;
 
@@ -98,8 +91,8 @@ const Title = styled(motion.h1)`
   text-shadow: 1px 1px 1px ${(props) => props.theme.text};
 
   position: absolute;
-  top: 2rem;
-  left: 1rem;
+  top: 0; // Sửa lại từ 2rem thành 0
+  left: 0.5rem;
   z-index: 15;
 
   @media (max-width: 64em) {
@@ -113,24 +106,37 @@ const Title = styled(motion.h1)`
   }
 `;
 const Text = styled.div`
-  width: 24%;
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 30vw;
+  height: 90vh;
   font-size: ${(props) => props.theme.fontmd};
   font-weight: 400;
   line-height: 1.7;
-  position: absolute;
   padding: 2.5rem 2rem 2.5rem 2.5rem;
-  top: 0;
-  right: 0;
   z-index: 11;
   background: rgba(255,255,255,0.85);
   border-left: 3px solid ${(props) => props.theme.text};
   border-radius: 0 8px 8px 0;
-  max-height: 95vh;
   overflow-y: auto;
   box-sizing: border-box;
 
+  @media (max-width: 70em) {
+    width: 40vw;
+    height: 80vh;
+  }
+  @media (max-width: 64em) {
+    width: 50vw;
+    height: 80vh;
+  }
   @media (max-width: 48em) {
-    display: none;
+    width: 60vw;
+    height: 60vh;
+  }
+  @media (max-width: 30em) {
+    width: 80vw;
+    height: 50vh;
   }
 `;
 
@@ -237,7 +243,7 @@ let t1= gsap.timeline();
       <Title
         data-scroll data-scroll-speed="-2" data-scroll-direction="horizontal"
       >
-        New Arrivals
+        Triết học Marx
       </Title>
 
       <Container ref={ScrollingRef}>

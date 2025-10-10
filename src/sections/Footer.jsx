@@ -151,23 +151,13 @@ const Footer = () => {
             home
           </li>
           <li aria-hidden="true" onClick={() => handleScroll(".about")}>
-            about
+            bối cảnh
           </li>
           <li aria-hidden="true" onClick={() => handleScroll("#shop")}>
-            shop
+            diễn biến
           </li>
           <li aria-hidden="true" onClick={() => handleScroll(".new-arrival")}>
-            new arrival
-          </li>
-          <li>
-            <a href="https://google.com" target={"_blank"} rel="noreferrer">
-              look book
-            </a>
-          </li>
-          <li>
-            <a href="https://google.com" target={"_blank"} rel="noreferrer">
-              reviews
-            </a>
+            triết học
           </li>
         </ul>
         <Bottom>
@@ -176,21 +166,7 @@ const Footer = () => {
             data-scroll-speed="2"
             data-scroll-direction="horizontal"
           >
-            &copy; 2022. All Rights Reserved.
-          </span>
-          <span
-            data-scroll
-            data-scroll-speed="-2"
-            data-scroll-direction="horizontal"
-          >
-            Made with &hearts; by{" "}
-            <a
-              href="http://devdreaming.com"
-              target={"_blank"}
-              rel="dofollow noreferrer"
-            >
-              CodeBucks
-            </a>
+            &copy; 2025. All Rights Reserved.
           </span>
         </Bottom>
       </FooterComponent>
